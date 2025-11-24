@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>proect 1 - Динамический Каталог</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="text">
+            <h2>excluzive</h2>
+            <h3>home</h3>
+            <h3>about</h3>
+            <h3>contact</h3>
+            <h3>sing up</h3>
+        </div>
+        <div class="link">
+            <div>
+                <input type="textin" placeholder="typeing...">
+            </div>
+            <button><img src="./img/издо.png" alt=""></button>
+            <img class="izbr" src="./img/журок.png" alt="">
+            <img class="korzina" id="open-cart" src="./img/карзиан.png" alt="Корзина">
+            <img class="chelovek" src="./img/адам.png" alt="">
+        </div>
+    </div>
+
+    <div class="section">
+        </div>
+
+    <div id="cart-modal">
+        <h2 class="text-2xl font-bold mb-4">🛒 Ваша Корзина</h2>
+        <div id="cart-items-list">
+            </div>
+        <div id="total-container">
+            Общая сумма: <span id="cart-total">$ 0</span>
+        </div>
+        <button onclick="clearCart()" class="w-full mt-4 p-2 bg-red-600 hover:bg-red-700 text-white rounded-md">
+            Очистить корзину
+        </button>
+        <button onclick="toggleCart()" class="w-full mt-2 p-2 bg-gray-300 hover:bg-gray-400 text-black rounded-md">
+            Закрыть
+        </button>
+    </div>
+
+    <div id="toast-notification">
+        Товар добавлен в корзину!
+    </div>
+
+    <script src="mini.js"></script>
+    <script src="old.js"></script>
+</body>
+</html>
